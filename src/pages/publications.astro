@@ -66,9 +66,19 @@ const scholar = siteConfig.socialLinks?.find(
                       {paper.paperUrl && (
                         <Button
                           href={paper.paperUrl}
+                          data-no-swup
                           class={`space-btn-filled ${pillButtonClass} hover:-translate-y-0.5`}
                         >
                           PDF
+                        </Button>
+                      )}
+                      {paper.websiteUrl && (
+                        <Button
+                          href={paper.websiteUrl}
+                          data-no-swup
+                          class={`space-btn-filled ${pillButtonClass} hover:-translate-y-0.5`}
+                        >
+                          Website
                         </Button>
                       )}
                       {paper.researchQuestions && (

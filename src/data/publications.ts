@@ -16,6 +16,7 @@ export type Publication = {
     authors: string[];
     authorNote?: string;
     paperUrl?: string;
+    websiteUrl?: string;
     teaser?: ImageMetadata;
     researchQuestions?: string;
     questionsLabel?: string;
@@ -29,6 +30,8 @@ export const publications: Publication[] = [
         year: 2027,
         venue: "ACM Conference on Human Factors in Computing Systems (CHI'27)",
         authors: ["Yujin Kim", "Xinyi Lu", "Yan Tao", "Zoe Kaputa", "Pragati Maheshwary", "Chenyang Wang", "Kenneth Holstein", "Hariharan Subramonyam", "Luke Guerdan", "Advait Sarkar", "Xu Wang", "Shamya Karumbaiah", "Devansh Saxena"],
+        paperUrl: "/papers/educators-as-evaluators-chiea27.pdf",
+        websiteUrl: "https://sites.google.com/view/educatoraievaluation2027",
         teaser: evaluatorsTeaser,
         researchQuestions: "Q1. What should educators evaluate when GenAI enters the classroom, and how, given their limited time?\nQ2. Rather than placing the full burden of evaluation on individual educators, how can GenAI and its surrounding environment be designed to make educator-led evaluation possible?",
         questionsLabel: "Workshop Questions"
@@ -37,7 +40,7 @@ export const publications: Publication[] = [
         title: "SALSA: Supporting Instructors in Shaping Appropriate Student–AI Interaction for Learning in Assignments",
         keywords: ["AI for Education", "Human-AI Interaction", "Interactive AI Systems"],
         year: 2027,
-        venue: "In submission",
+        venue: "Under minor revision",
         authors: ["Yujin Kim", "Pragati Maheshwary", "Shamya Karumbaiah", "David McHugh", "Devansh Saxena"],
         teaser: salsaTeaser,
         researchQuestions: "RQ1. How do higher education instructors shape student–AI interaction in assignments, and what challenges and needs do they have?\nRQ2. How can a tool be designed to help instructors shape this interaction?\nRQ3. How does SALSA support this process, and what sociotechnical gaps emerge?"
